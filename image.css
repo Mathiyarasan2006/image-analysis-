@@ -1,0 +1,63 @@
+/* Reset default browser styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Page background */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #1e3c72, #2a5298);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Main container */
+.container {
+    background: #ffffff;
+    width: 90%;
+    max-width: 900px;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.25);
+    text-align: center;
+}
+
+/* Title */
+.container h2 {
+    font-size: 28px;
+    color: #1e3c72;
+    margin-bottom: 8px;
+}
+
+/* Subtitle */
+.container p {
+    font-size: 15px;
+    color: #555;
+    margin-bottom: 15px;
+}
+
+/* Video frame */
+.video-frame {
+    margin-top: 15px;
+    border-radius: 10px;
+    overflow: hidden;
+    border: 4px solid #1e3c72;
+}
+
+/* Live stream image */
+.video-frame img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* Footer text */
+.footer {
+    margin-top: 15px;
+    font-size: 13px;
+    color: #777;
+}

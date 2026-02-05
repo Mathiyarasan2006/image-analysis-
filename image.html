@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Object Detection</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='image.css') }}">
+</head>
+<body>
+
+<div class="container">
+    <h2>Automatic Object Detection using AI</h2>
+    <p>Live Camera Detection – No Image Upload</p>
+
+    <div class="video-frame">
+        <img src="{{ url_for('video') }}">
+    </div>
+
+    <div class="footer">
+        Mini Project | AI & Computer Vision
+    </div>
+</div>
+
+</body>
+</html>
